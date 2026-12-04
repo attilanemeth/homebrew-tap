@@ -1,6 +1,6 @@
 cask "nertorrent" do
-  version "0.1.0"
-  sha256 "f2d2f00ab208b987843f503908be183e52732099304d5ca429037ceaf113928f"
+  version "0.2.0"
+  sha256 "c0c78fb3f9ba03b179e642533ab8e61cc1a9d56456390e330aa81d1353450f8f"
 
   url "https://github.com/attilanemeth/nerTorrent/releases/download/v#{version}/nertorrent_#{version}_universal.dmg"
   name "nerTorrent"
