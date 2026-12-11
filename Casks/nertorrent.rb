@@ -1,6 +1,6 @@
 cask "nertorrent" do
   version "1.0.0"
-  sha256 "8c0eb3c041a37bfd4a09d9730e8233c45aa90653575d5c88474266b50ae3d520"
+  sha256 "d63da8c0ee9a6da76d687ad5749a057807cdc70c17b117ffe1b9820482c90574"
 
   url "https://github.com/attilanemeth/nerTorrent/releases/download/v#{version}/nertorrent_#{version}_universal.dmg"
   name "nerTorrent"
@@ -27,13 +27,4 @@ cask "nertorrent" do
     "~/Library/Saved Application State/io.github.attilanemeth.nertorrent.savedState",
     "~/Library/WebKit/io.github.attilanemeth.nertorrent",
   ]
-
-  caveats <<~EOS
-    nerTorrent is not notarized. If macOS blocks the first launch, open
-    System Settings > Privacy & Security and select Open Anyway, or run:
-
-      xattr -dr com.apple.quarantine "#{appdir}/nerTorrent.app"
-
-    Repeat this after a brew upgrade. Use the in-app updater for normal updates.
-  EOS
 end
