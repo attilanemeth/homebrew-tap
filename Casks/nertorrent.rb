@@ -1,6 +1,6 @@
 cask "nertorrent" do
-  version "1.0.0"
-  sha256 "d63da8c0ee9a6da76d687ad5749a057807cdc70c17b117ffe1b9820482c90574"
+  version "1.1.0"
+  sha256 "806a6d8928337f587c849620f90cf5ce7040507222f16b71663b11597bdcaf26"
 
   url "https://github.com/attilanemeth/nerTorrent/releases/download/v#{version}/nertorrent_#{version}_universal.dmg"
   name "nerTorrent"
@@ -22,9 +22,11 @@ cask "nertorrent" do
     "~/Library/Application Support/io.github.attilanemeth.nertorrent",
     "~/Library/Application Support/nertorrent",
     "~/Library/Caches/io.github.attilanemeth.nertorrent",
+    "~/Library/Caches/nertorrent",
     "~/Library/Logs/io.github.attilanemeth.nertorrent",
     "~/Library/Preferences/io.github.attilanemeth.nertorrent.plist",
     "~/Library/Saved Application State/io.github.attilanemeth.nertorrent.savedState",
     "~/Library/WebKit/io.github.attilanemeth.nertorrent",
+    "~/Library/WebKit/nertorrent",
   ]
 end
